@@ -2,22 +2,22 @@
 
 Play a trick-taking card game with **2–8 friends** on Windows and Android. Bid how many tricks you expect to win, then try to hit your bid exactly.
 
-## Get the game
+## Download German Bridge v0.1.1
 
-[**Browse releases**](https://github.com/daniellooi1710/German-Bridge-Downloads/releases) · [Installation and updates](INSTALL.md)
+[Release notes](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/tag/v0.1.1) · [Installation and updates](INSTALL.md) · [SHA256SUMS.txt](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.1.1/SHA256SUMS.txt)
 
-Open the newest stable release and expand **Assets**. If there are no releases listed yet, the first public download is still being prepared.
-
-| Device | Choose | Next step |
+| Device | Build 13 | Next step |
 | --- | --- | --- |
-| Windows x64 | The file ending in `-Windows-x64.zip` | [Extract and play](INSTALL.md#windows) |
-| Android ARM64 | The file ending in `.apk` | [Install on your phone](INSTALL.md#android) |
+| Windows x64 | [Download ZIP](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.1.1/GermanBridge-0.1.1-Windows-x64.zip) | [Extract and play](INSTALL.md#windows) |
+| Android ARM64 | [Download APK](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.1.1/GermanBridge-0.1.1.apk) | [Install on your phone](INSTALL.md#android) |
+
+The Windows executable is unsigned. Check the file hash before opening it. Players on v0.1.0 build 12 can keep playing with v0.1.1. Players on v0.0.8 and earlier need to update to join these rooms.
 
 The **Source code** archives contain this repository’s documentation. The playable files are attached separately. Use [SHA256SUMS.txt](INSTALL.md#verify-a-download) from the same release to check a download.
 
 ## Play your first match
 
-1. Connect to the internet. Have everyone in your group use the same release.
+1. Connect to the internet. Use v0.1.1 or compatible build 12.
 2. Pick different player names. One person selects **Host room** and shares the six-character code privately.
 3. Everyone else enters the code and selects **Join room**. The host checks the player list and selects **Start match**.
 4. Open **How to play** on the welcome screen or **Room → How to play** during a match for bidding and scoring rules.
