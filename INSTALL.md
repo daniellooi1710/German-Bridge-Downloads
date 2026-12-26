@@ -19,14 +19,14 @@ Choose your file under **Assets** on the [Releases page](https://github.com/dani
 3. Select **Install** or **Update**. Open **German Bridge** after installation.
 4. If you granted installation permission, turn it off again under **Settings → Apps → Special app access → Install unknown apps**. Select the app you used and switch off **Allow from this source**. Menu names vary by device. [Google’s installation guidance](https://support.google.com/pixelphone/answer/7391672?hl=en-uk)
 
-**Updating?** Install over your existing game. If Android reports a conflicting package or signature, stop and keep the existing installation. Uninstalling or clearing data can erase your local scores. German Bridge Pilot has separate game history.
+**Updating?** Install over your existing game. If Android reports a conflicting package or signature, stop and keep the existing installation. Uninstalling or clearing data can erase your saved name and local scores. German Bridge Pilot has separate game history.
 
 ## Verify a download
 
 Download **SHA256SUMS.txt** from the same release as your ZIP or APK. On Windows, open PowerShell in the download folder and run the command below, replacing the example filename with your actual file.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\GermanBridge-0.1.4-Windows-x64.zip"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\GermanBridge-0.2.0-Windows-x64.zip"
 ```
 
 You can also check an APK this way before transferring it to your phone. Compare all 64 characters of the hash with the entry for that exact filename. Uppercase and lowercase are equivalent. If they differ, discard the file and download it again from the release.
@@ -35,7 +35,7 @@ You can also check an APK this way before transferring it to your phone. Compare
 
 ## Rejoin a match
 
-After restarting, enter the original room code. Copy your saved seat key, select **Paste my seat key**, then **Join room**. Use the version you started the match with.
+After restarting, check your name, select **Start game** and enter the original room code. Copy your saved seat key, select **Paste my seat key**, then **Join room**. Use the version you started the match with.
 
 If online play is under maintenance, try again later. **Game history** and **How to play** remain available offline.
 
