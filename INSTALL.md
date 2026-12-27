@@ -26,7 +26,7 @@ Choose your file under **Assets** on the [Releases page](https://github.com/dani
 Download **SHA256SUMS.txt** from the same release as your ZIP or APK. On Windows, open PowerShell in the download folder and run the command below, replacing the example filename with your actual file.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\GermanBridge-0.3.0-Windows-x64.zip"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\GermanBridge-0.3.1-Windows-x64.zip"
 ```
 
 You can also check an APK this way before transferring it to your phone. Compare all 64 characters of the hash with the entry for that exact filename. Uppercase and lowercase are equivalent. If they differ, discard the file and download it again from the release.
@@ -34,6 +34,10 @@ You can also check an APK this way before transferring it to your phone. Compare
 [Microsoft’s Get-FileHash reference](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash)
 
 ## Rejoin a match
+
+Host room, Join room and Resume previous game now show the current connection step. During longer waits, you can cancel and retry.
+
+Start game begins Epic sign-in when the room choices appear, even with a saved name. Hosting a room or joining one still takes a separate tap.
 
 If you lose your connection, open German Bridge on the same device and select **Rejoin game**. The game remembers your seat for up to 30 minutes. You no longer need to save a room code or seat key to return.
 
