@@ -26,7 +26,7 @@ Choose your file under **Assets** on the [Releases page](https://github.com/dani
 Download **SHA256SUMS.txt** from the same release as your ZIP or APK. On Windows, open PowerShell in the download folder and run the command below, replacing the example filename with your actual file.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\GermanBridge-0.2.2-Windows-x64.zip"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\GermanBridge-0.3.0-Windows-x64.zip"
 ```
 
 You can also check an APK this way before transferring it to your phone. Compare all 64 characters of the hash with the entry for that exact filename. Uppercase and lowercase are equivalent. If they differ, discard the file and download it again from the release.
@@ -35,7 +35,11 @@ You can also check an APK this way before transferring it to your phone. Compare
 
 ## Rejoin a match
 
-After restarting, check your name, select **Start game** and enter the original room code. Copy your saved seat key, select **Paste my seat key**, then **Join room**. Use the version you started the match with.
+If you lose your connection, open German Bridge on the same device and select **Rejoin game**. The game remembers your seat for up to 30 minutes. You no longer need to save a room code or seat key to return.
+
+If you choose **Not now** or **Leave room**, select **Resume previous game** on Welcome. When prompted, choose **Cancel** to keep your place. Confirming **Start new game** gives up recovery immediately.
+
+Finish your match before updating. Recovery requires the same installation and build, and the original match must still be available. If protected storage is unavailable, recovery can stop working when the app closes.
 
 If online play is under maintenance, try again later. **Game history** and **How to play** remain available offline.
 
