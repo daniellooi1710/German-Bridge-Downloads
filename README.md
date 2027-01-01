@@ -2,31 +2,35 @@
 
 Play a trick-taking card game with **2–8 friends** on Windows and Android. Bid how many tricks you expect to win, then try to hit your bid exactly.
 
-## Download German Bridge v0.4.0
+## Download German Bridge v0.5.0
 
-[Release notes](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/tag/v0.4.0) · [Installation and updates](INSTALL.md) · [SHA256SUMS.txt](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.4.0/SHA256SUMS.txt)
+[Release notes](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/tag/v0.5.0) · [Installation and updates](INSTALL.md) · [SHA256SUMS.txt](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.5.0/SHA256SUMS.txt)
 
-| Device | Build 25 | Next step |
+| Device | Build 26 | Next step |
 | --- | --- | --- |
-| Windows x64 | [Download ZIP](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.4.0/GermanBridge-0.4.0-Windows-x64.zip) | [Extract and play](INSTALL.md#windows) |
-| Android ARM64 | [Download APK](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.4.0/GermanBridge-0.4.0.apk) | [Install on your phone](INSTALL.md#android) |
+| Windows x64 | [Download ZIP](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.5.0/GermanBridge-0.5.0-Windows-x64.zip) | [Extract and play](INSTALL.md#windows) |
+| Android ARM64 | [Download APK](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.5.0/GermanBridge-0.5.0.apk) | [Install on your phone](INSTALL.md#android) |
 
-**Update to v0.4.0 for new online games on Windows and Android.** Finish your match before updating. Active games cannot resume across builds. On Android, install over the existing app to keep your history. On Windows, extract the entire ZIP to a new folder. The Windows executable is unsigned.
+**Update to v0.5.0 for new online games on Windows and Android.** Finish your match before updating. Active games cannot resume across builds. On Android, install over the existing app to keep your history. On Windows, extract the entire ZIP to a new folder. The Windows executable is unsigned.
 
 The playable files are attached to the release. The **Source code** archives contain documentation. [Verify your download](INSTALL.md#verify-a-download) before installing.
 
+## Your profile
+
+On first launch, enter a name and tap **Continue**. Use 1–20 letters, digits, spaces, hyphens or underscores. Each player needs a different name. Tap the profile icon at the top left to change yours later. On Android, Join moves beside Paste while the keyboard is open.
+
 ## Play nearby on Android 10+
 
-Everyone needs build 25. You can play without internet on the same private Wi-Fi or a player’s hotspot.
+Everyone needs build 26. You can play without internet on the same private Wi-Fi or a player’s hotspot.
 
 1. Connect all phones to the same network. For a hotspot, one player turns it on in Android settings and the others connect to it.
-2. Select **Play nearby**, enter different names and tap **Continue nearby**. Only the hotspot provider selects **I provide the hotspot**. Everyone else uses **Current Wi-Fi**.
+2. Choose **Play nearby**. The game checks available Wi-Fi and hotspot connections automatically. If it asks you to select a network, only the phone sharing the hotspot should choose **I provide the hotspot**.
 3. One player taps **Host**. Others enter the four digits and tap **Join**, or tap **Scan QR** and point the camera at the host’s QR. If scanning stalls, try a slight tilt or change the distance.
 4. Compare the names and all six **Match** digits across the phones. If anything differs, cancel. When everyone agrees, the host taps **All match — start**.
 
 ## Play online on Windows and Android
 
-1. Connect to the internet. Choose **Play online** if offered. Enter different names and select **Start game**.
+1. Connect to the internet and choose **Play online**.
 2. One player selects **Host room** and shares the six-character code privately. Everyone else types or pastes the code and selects **Join room**.
 3. The host checks the player list and selects **Start match**.
 
