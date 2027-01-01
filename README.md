@@ -1,32 +1,35 @@
 # German Bridge
 
-Play a trick-taking card game with **2–8 friends** on Windows and Android. Bid how many tricks you expect to win, then try to hit your bid exactly.
+Play a trick-taking card game with **2–8 players** on Windows and Android. Bid how many tricks you expect to win, then try to hit your bid exactly.
 
 ## Downloads
 
-| Device | Game | Installation | Checksum |
-| --- | --- | --- | --- |
-| Android ARM64 | [v0.5.1 build 27 APK](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.5.1/GermanBridge-0.5.1.apk) | [Install on your phone](INSTALL.md#android) | [SHA256](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.5.1/SHA256SUMS.txt) |
-| Windows x64 | [v0.5.0 build 26 ZIP](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.5.0/GermanBridge-0.5.0-Windows-x64.zip) | [Extract and play](INSTALL.md#windows) | [SHA256](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.5.0/SHA256SUMS.txt) |
+**Finish your match before updating.** Unfinished games cannot resume across builds. New online games require v0.6.0 or later. For **Play nearby**, everyone at the table needs the same version and build.
 
-[Android release notes](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/tag/v0.5.1) · [Windows release notes](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/tag/v0.5.0)
+| Device | Game | Installation |
+| --- | --- | --- |
+| Windows x64 | [v0.6.0 build 28 ZIP](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.6.0/GermanBridge-0.6.0-Windows-x64.zip) | [Extract and play](INSTALL.md#windows) |
+| Android ARM64 | [v0.6.0 build 28 APK](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.6.0/GermanBridge-0.6.0.apk) | [Install on your phone](INSTALL.md#android) |
 
-**New online games require v0.5.0 or later.** Finish your match before updating. Active games cannot resume across builds. On Android, install over the existing app to keep your history. On Windows, extract the entire ZIP to a new folder. The Windows executable is unsigned.
+[Release notes](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/tag/v0.6.0) · [SHA256SUMS.txt for both downloads](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.6.0/SHA256SUMS.txt) · [Verify your download](INSTALL.md#verify-a-download)
 
-The playable files are attached to the release. The **Source code** archives contain documentation. [Verify your download](INSTALL.md#verify-a-download) before installing.
+On Windows, extract the entire ZIP into a new folder. The Windows executable is unsigned. On Android, install over the existing app to keep your history. The **Source code** archives contain documentation only.
 
 ## Your profile
 
-On first launch, enter a name and tap **Continue**. Use 1–20 letters, digits, spaces, hyphens or underscores. Each player needs a different name. Tap the profile icon at the top left to change yours later. On Android, Join moves beside Paste while the keyboard is open.
+On first launch, enter a name and select **Continue**. Use 1–20 letters, digits, spaces, hyphens or underscores. Each player needs a different name. Select the profile icon at the top left to change yours later. On Android, Join moves beside Paste while the keyboard is open.
 
-## Play nearby on Android 10+
+## Play nearby on Windows and Android
 
-Everyone needs the same Android build. If one phone updates to build 27, update the others before starting a Nearby game. You can play without internet on the same private Wi-Fi or a player’s hotspot.
+Windows PCs and Android 10+ phones can now play together without internet. Either can host. Windows runs one copy of the game at a time.
 
-1. Connect all phones to the same network. For a hotspot, one player turns it on in Android settings and the others connect to it.
-2. Choose **Play nearby**. The game checks available Wi-Fi and hotspot connections automatically. If it asks you to select a network, only the phone sharing the hotspot should choose **I provide the hotspot**.
-3. One player taps **Host**. Others enter the four digits and tap **Join**, or tap **Scan QR** and point the camera at the host’s QR. If scanning stalls, try a slight tilt or change the distance.
-4. Compare the names and all six **Match** digits across the phones. If anything differs, cancel. When everyone agrees, the host taps **All match — start**.
+1. Connect everyone to the same private network. Use the same Wi-Fi, connect a PC by Ethernet to the same router, or join a player’s hotspot.
+2. Choose **Play nearby**. One player selects **Host**. Everyone else enters all four digits of the room code, including any leading zeros, and selects **Join**. On Windows you can also press Enter. If both devices are Android phones, the guest can use **Scan QR** instead.
+3. Compare names, seats and all six **Match** digits aloud. If anything differs, cancel. When everyone agrees, the host selects **All match — start**.
+
+If the room doesn’t appear, check that the network allows devices to reach each other. Choose the connection you’re using if prompted and retry. Only the phone sharing a hotspot should select **I provide the hotspot**.
+
+If you leave during the comparison, ask whether the host started. Select **Rejoin room or check nearby start** on the original device. Choose **Rejoin room** for a waiting host or **Check nearby start** if the host may have started. See [returning to a room](INSTALL.md#return-to-a-nearby-room) and [changing hosts](INSTALL.md#change-the-nearby-host).
 
 ## Play online on Windows and Android
 
