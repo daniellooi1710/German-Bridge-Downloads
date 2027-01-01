@@ -1,6 +1,6 @@
 # Install or update German Bridge
 
-Choose your file under **Assets** on the [Releases page](https://github.com/daniellooi1710/German-Bridge-Downloads/releases). New online games require v0.5.0 or later. Play nearby requires Android 10+ and the same build on each phone. Finish any active match before updating. You cannot resume an unfinished game across builds.
+Choose the APK under **Assets** for [Android v0.5.1](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/tag/v0.5.1) or the ZIP for [Windows v0.5.0](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/tag/v0.5.0). New online games require v0.5.0 or later. Play nearby requires Android 10+ and the same build on each phone. Finish any active match before updating. You cannot resume an unfinished game across builds.
 
 ## Windows
 

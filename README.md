@@ -2,16 +2,16 @@
 
 Play a trick-taking card game with **2–8 friends** on Windows and Android. Bid how many tricks you expect to win, then try to hit your bid exactly.
 
-## Download German Bridge v0.5.0
+## Downloads
 
-[Release notes](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/tag/v0.5.0) · [Installation and updates](INSTALL.md) · [SHA256SUMS.txt](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.5.0/SHA256SUMS.txt)
+| Device | Game | Installation | Checksum |
+| --- | --- | --- | --- |
+| Android ARM64 | [v0.5.1 build 27 APK](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.5.1/GermanBridge-0.5.1.apk) | [Install on your phone](INSTALL.md#android) | [SHA256](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.5.1/SHA256SUMS.txt) |
+| Windows x64 | [v0.5.0 build 26 ZIP](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.5.0/GermanBridge-0.5.0-Windows-x64.zip) | [Extract and play](INSTALL.md#windows) | [SHA256](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.5.0/SHA256SUMS.txt) |
 
-| Device | Build 26 | Next step |
-| --- | --- | --- |
-| Windows x64 | [Download ZIP](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.5.0/GermanBridge-0.5.0-Windows-x64.zip) | [Extract and play](INSTALL.md#windows) |
-| Android ARM64 | [Download APK](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.5.0/GermanBridge-0.5.0.apk) | [Install on your phone](INSTALL.md#android) |
+[Android release notes](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/tag/v0.5.1) · [Windows release notes](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/tag/v0.5.0)
 
-**Update to v0.5.0 for new online games on Windows and Android.** Finish your match before updating. Active games cannot resume across builds. On Android, install over the existing app to keep your history. On Windows, extract the entire ZIP to a new folder. The Windows executable is unsigned.
+**New online games require v0.5.0 or later.** Finish your match before updating. Active games cannot resume across builds. On Android, install over the existing app to keep your history. On Windows, extract the entire ZIP to a new folder. The Windows executable is unsigned.
 
 The playable files are attached to the release. The **Source code** archives contain documentation. [Verify your download](INSTALL.md#verify-a-download) before installing.
 
@@ -21,7 +21,7 @@ On first launch, enter a name and tap **Continue**. Use 1–20 letters, digits, 
 
 ## Play nearby on Android 10+
 
-Everyone needs build 26. You can play without internet on the same private Wi-Fi or a player’s hotspot.
+Everyone needs the same Android build. If one phone updates to build 27, update the others before starting a Nearby game. You can play without internet on the same private Wi-Fi or a player’s hotspot.
 
 1. Connect all phones to the same network. For a hotspot, one player turns it on in Android settings and the others connect to it.
 2. Choose **Play nearby**. The game checks available Wi-Fi and hotspot connections automatically. If it asks you to select a network, only the phone sharing the hotspot should choose **I provide the hotspot**.
