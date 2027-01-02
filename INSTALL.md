@@ -2,11 +2,11 @@
 
 **Finish your match before updating.** You cannot resume an unfinished game across builds. New online games require v0.7.0 or later on both platforms. For **Play nearby**, use the same version and build on every device. Android phones need Android 10 or newer for Nearby.
 
-Under **Assets** on the [v0.7.0 release page](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/tag/v0.7.0), choose the Windows x64 ZIP or the Android ARM64 APK. Both are build 29.
+Under **Assets** on the [v0.7.1 release page](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/tag/v0.7.1), choose the Windows x64 ZIP or the Android ARM64 APK. Both are build 30.
 
 ## Windows
 
-1. Download the [Windows x64 ZIP](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.7.0/GermanBridge-0.7.0-Windows-x64.zip). The Windows executable is unsigned. [Check the download](#verify-a-download) before extracting it.
+1. Download the [Windows x64 ZIP](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.7.1/GermanBridge-0.7.1-Windows-x64.zip). The Windows executable is unsigned. [Check the download](#verify-a-download) before extracting it.
 2. Close the game if it is running. In File Explorer, right-click the ZIP and choose **Extract All**. Choose a new folder for this version.
 3. Open the extracted folder and run **GermanBridge.exe**. Keep the executable, data folder and supporting files together.
 
@@ -16,7 +16,7 @@ Under **Assets** on the [v0.7.0 release page](https://github.com/daniellooi1710/
 
 ## Android
 
-1. Download the [Android ARM64 APK](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.7.0/GermanBridge-0.7.0.apk). Keep Google Play Protect enabled.
+1. Download the [Android ARM64 APK](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.7.1/GermanBridge-0.7.1.apk). Keep Google Play Protect enabled.
 2. Open the APK from **Downloads**. If prompted, review which browser or file manager is requesting permission. Only allow that app to install this download if you trust the source.
 3. Select **Install** or **Update**. Open **German Bridge** after installation.
 4. If you granted installation permission, turn it off again under **Settings → Apps → Special app access → Install unknown apps**. Select the app you used and switch off **Allow from this source**. Menu names vary by device. [Google’s installation guidance](https://support.google.com/pixelphone/answer/7391672?hl=en-uk)
@@ -25,11 +25,11 @@ Under **Assets** on the [v0.7.0 release page](https://github.com/daniellooi1710/
 
 ## Verify a download
 
-Download [SHA256SUMS.txt](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.7.0/SHA256SUMS.txt) from the same release as your ZIP or APK. On Windows, open PowerShell in the download folder and run the command for your file. You can check the APK before transferring it to your phone.
+Download [SHA256SUMS.txt](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.7.1/SHA256SUMS.txt) from the same release as your ZIP or APK. On Windows, open PowerShell in the download folder and run the command for your file. You can check the APK before transferring it to your phone.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\GermanBridge-0.7.0-Windows-x64.zip"
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\GermanBridge-0.7.0.apk"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\GermanBridge-0.7.1-Windows-x64.zip"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\GermanBridge-0.7.1.apk"
 ```
 
 Compare all 64 characters of the hash with the entry for that exact filename. Uppercase and lowercase are equivalent. If they differ, discard the file and download it again from the release.
@@ -44,7 +44,7 @@ For Nearby, reconnect the original devices to the same private network. Select *
 
 ### Return to a Nearby room
 
-If you selected **Back**, choose **Return to room**. If you selected **Leave room**, ask the host for the current code and join again as a new player. A disbanded room cannot be rejoined.
+If you selected **Back**, choose **Return to room** on the main menu. If you selected **Leave room**, ask the host for the current code and join again as a new player. A disbanded room cannot be rejoined.
 
 If your connection drops during the Match comparison, ask the host whether they started. On the original device, choose **Rejoin room or check nearby start** if it appears.
 
@@ -61,6 +61,6 @@ Check the proposed host’s name and seat together. If asked, choose **Rejoin** 
 
 ## When Play online is disabled
 
-On older versions, choose **Update now** when prompted or download v0.7.0 above. On v0.7.0, reconnect and select **Retry online** to check again. **Game history**, **How to play** and supported Nearby games work offline.
+On older versions, choose **Update now** when prompted or download v0.7.1 above. On v0.7.0 or later, reconnect and select **Retry online** to check again. **Game history**, **How to play** and supported Nearby games work offline.
 
 [Back to German Bridge](README.md)

@@ -8,10 +8,10 @@ Play a trick-taking card game with **2–8 players** on Windows and Android. Bid
 
 | Device | Game | Installation |
 | --- | --- | --- |
-| Windows x64 | [v0.7.0 build 29 ZIP](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.7.0/GermanBridge-0.7.0-Windows-x64.zip) | [Extract and play](INSTALL.md#windows) |
-| Android ARM64 | [v0.7.0 build 29 APK](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.7.0/GermanBridge-0.7.0.apk) | [Install on your phone](INSTALL.md#android) |
+| Windows x64 | [v0.7.1 build 30 ZIP](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.7.1/GermanBridge-0.7.1-Windows-x64.zip) | [Extract and play](INSTALL.md#windows) |
+| Android ARM64 | [v0.7.1 build 30 APK](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.7.1/GermanBridge-0.7.1.apk) | [Install on your phone](INSTALL.md#android) |
 
-[Release notes](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/tag/v0.7.0) · [SHA256SUMS.txt for both downloads](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.7.0/SHA256SUMS.txt) · [Verify your download](INSTALL.md#verify-a-download)
+[Release notes](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/tag/v0.7.1) · [SHA256SUMS.txt for both downloads](https://github.com/daniellooi1710/German-Bridge-Downloads/releases/download/v0.7.1/SHA256SUMS.txt) · [Verify your download](INSTALL.md#verify-a-download)
 
 On Windows, extract the entire ZIP into a new folder. The Windows executable is unsigned. On Android, install over the existing app to keep your history. The **Source code** archives contain documentation only.
 
@@ -21,7 +21,7 @@ On first launch, enter a name and select **Continue**. Use 1–20 letters, digit
 
 ## Waiting rooms
 
-In both Nearby and Online, **Back** keeps your seat. Select **Return to room** to go back without retyping the code. If the host starts while you’re on that screen, you’ll join the game automatically.
+In Nearby and Online, **Back** opens the main menu and keeps your seat. **Return to room** replaces both play buttons. You can read **How to play** or check **Game history** while you wait. If the host starts, you’ll join the game automatically.
 
 Guests can choose **Leave room** to give up their seat. In Nearby, compare the new **Match** after a guest leaves. Hosts can choose **Disband room** to send everyone back to Welcome. Connected players see a notice.
 
